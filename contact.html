@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Send North Star Bakery a preorder or a question using the front-end demonstration form.">
+  <title>Preorder &amp; contact — North Star Bakery</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="North Star Bakery home">North Star<span class="brand-mark">.</span></a>
+    <nav class="primary-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="products.html">Our baking</a><a href="about.html">Our story</a><a href="contact.html" aria-current="page">Preorder &amp; contact</a>
+    </nav>
+  </header>
+  <main id="main" class="page-shell">
+    <header class="page-intro">
+      <p class="eyebrow">A note to the bakery</p>
+      <h1>Let’s talk bread.</h1>
+      <p>Have a question, a cake idea, or a loaf in mind? Leave us a note below. We love hearing what you’re celebrating—or simply craving.</p>
+    </header>
+    <section class="contact-layout" aria-label="Contact information and demo form">
+      <div class="contact-copy">
+        <p class="eyebrow">Before you write</p>
+        <h2>Planning a pickup?</h2>
+        <p>Our bakes are made in small batches, so a little notice helps us plan. The form is a front-end demo only: it does not send or save your message, and no order is placed.</p>
+        <p>For ingredients or allergy questions, please tell us what you need to know. We’ll be glad to talk through what’s in the day’s bake.</p>
+        <p><a href="products.html">Browse the baking list</a></p>
+      </div>
+      <form class="contact-form" action="#" method="get">
+        <fieldset>
+          <legend>Your details</legend>
+          <div class="field">
+            <label for="name">Name <span aria-hidden="true">*</span></label>
+            <input id="name" name="name" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email <span aria-hidden="true">*</span></label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="request-type">What can we help with? <span aria-hidden="true">*</span></label>
+            <select id="request-type" name="request-type" required>
+              <option value="">Choose one</option>
+              <option value="preorder">A bread or pastry preorder</option>
+              <option value="cake">A cake question</option>
+              <option value="other">Something else</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="pickup-date">Preferred pickup date</label>
+            <input id="pickup-date" name="pickup-date" type="date">
+          </div>
+        </fieldset>
+        <div class="field">
+          <label for="details">What are you hoping for?</label>
+          <textarea id="details" name="details" rows="5" placeholder="Tell us the bake, quantity, or occasion."></textarea>
+        </div>
+        <div class="field">
+          <label for="allergies">Allergy notes or ingredient questions</label>
+          <textarea id="allergies" name="allergies" rows="3" placeholder="Share any ingredients you would like to ask about."></textarea>
+        </div>
+        <p class="form-note">Demo only: this form uses action="#" and does not submit to a backend or place an order.</p>
+        <button type="submit">Preview demo form</button>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>North Star Bakery · Small batches, shared gladly.</p>
+    <nav class="footer-nav" aria-label="Footer navigation"><a href="index.html">Home</a><a href="products.html">Baking</a><a href="about.html">Story &amp; hours</a></nav>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 700" role="img" aria-labelledby="title desc">
+  <title id="title">A baker's worktable</title><desc id="desc">A simple illustrated worktable with a loaf, rolling pin, and vase of wheat.</desc>
+  <rect width="620" height="700" rx="24" fill="#72816b"/>
+  <path d="M0 480h620v220H0z" fill="#a95740"/>
+  <path d="M140 484 174 654m304-170-34 170" stroke="#392a23" stroke-width="17"/>
+  <path d="M86 497c13-86 91-138 176-130 80 8 143 68 150 148-99 39-231 33-326-18z" fill="#f4eddf" stroke="#392a23" stroke-width="8"/>
+  <path d="M167 446c35-34 73-54 112-56-32 28-54 55-69 91m70-91c33 17 61 43 80 72-34-13-65-17-99-13" fill="none" stroke="#a95740" stroke-width="13" stroke-linecap="round"/>
+  <path d="M426 466h90l-12 107h-67z" fill="#f4eddf" stroke="#392a23" stroke-width="7"/>
+  <path d="M469 466c3-93-8-162-28-217m26 147-42-35m42-14 33-46m-36 0-27-37m31 109 40-32m-71-18-35-26" fill="none" stroke="#392a23" stroke-width="7" stroke-linecap="round"/>
+  <path d="M95 600h432" stroke="#392a23" stroke-width="6" opacity=".7"/>
+</svg>

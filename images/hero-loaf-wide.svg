@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-labelledby="title desc">
+  <title id="title">A loaf fresh from the oven</title><desc id="desc">A wide bakery table scene with a scored sourdough loaf and wheat.</desc>
+  <rect width="900" height="620" fill="#72816b"/>
+  <circle cx="712" cy="139" r="85" fill="#f4eddf" opacity=".55"/>
+  <path d="M0 450c180-33 311-6 452 25s267 22 448-12v157H0z" fill="#a95740"/>
+  <path d="M166 500c28-131 128-210 270-195 136 14 241 118 246 242-146 55-367 51-516-4z" fill="#f4eddf" stroke="#392a23" stroke-width="9"/>
+  <path d="M265 443c58-57 120-92 188-95-52 45-86 87-111 138m110-138c51 27 96 66 126 112-53-19-103-26-154-21" fill="none" stroke="#a95740" stroke-width="19" stroke-linecap="round"/>
+  <path d="M111 454c33-71 57-139 64-210m-54 98 50-40m-40 91 52-34m-47-52-34-34m61-33-30-39" fill="none" stroke="#392a23" stroke-width="8" stroke-linecap="round"/>
+  <path d="M77 511h746" stroke="#392a23" stroke-width="8" opacity=".75"/>
+  <circle cx="743" cy="408" r="28" fill="#a95740"/><circle cx="787" cy="452" r="17" fill="#f4eddf"/>
+</svg>

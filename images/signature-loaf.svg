@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 480" role="img" aria-labelledby="title desc">
+  <title id="title">North Star signature sourdough</title><desc id="desc">A round scored loaf cooling on a sage-colored linen.</desc>
+  <rect width="760" height="480" rx="30" fill="#72816b"/>
+  <path d="M70 380c95-79 200-89 315-67 124 24 211 6 305-50v217H70z" fill="#a95740" opacity=".82"/>
+  <ellipse cx="373" cy="276" rx="253" ry="160" fill="#f4eddf" stroke="#392a23" stroke-width="9"/>
+  <path d="M224 293c54-68 110-106 171-115-50 42-83 86-110 141m111-141c54 32 96 76 125 128-53-24-103-34-157-29" fill="none" stroke="#a95740" stroke-width="20" stroke-linecap="round"/>
+  <path d="M142 386c137 50 309 50 460 0" fill="none" stroke="#392a23" stroke-width="5" opacity=".55"/>
+</svg>

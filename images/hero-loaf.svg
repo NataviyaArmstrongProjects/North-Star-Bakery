@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 690" role="img" aria-labelledby="title desc">
+  <title id="title">Golden loaf on the bakery table</title><desc id="desc">A handmade illustration in cream, espresso, terracotta, and sage.</desc>
+  <rect width="700" height="690" fill="#72816b"/>
+  <circle cx="528" cy="150" r="89" fill="#f4eddf" opacity=".55"/>
+  <path d="M0 510c120-38 223-18 350 9s234 33 350-1v172H0z" fill="#a95740"/>
+  <path d="M107 539c27-117 119-186 243-173 129 14 221 115 231 229-114 68-350 67-474-3z" fill="#f4eddf" stroke="#392a23" stroke-width="8"/>
+  <path d="M195 493c52-56 110-84 174-87-45 35-79 75-103 123m104-123c45 25 81 60 108 102-47-18-91-27-136-26" fill="none" stroke="#a95740" stroke-width="17" stroke-linecap="round"/>
+  <path d="M80 397c29-68 50-130 56-193m-47 92 44-35m-34 80 47-31m-42-47-31-31m53-28-27-35" fill="none" stroke="#392a23" stroke-width="8" stroke-linecap="round"/>
+  <path d="M62 539h570" stroke="#392a23" stroke-width="8" opacity=".75"/>
+  <circle cx="564" cy="443" r="25" fill="#a95740"/><circle cx="600" cy="477" r="15" fill="#f4eddf"/>
+</svg>
