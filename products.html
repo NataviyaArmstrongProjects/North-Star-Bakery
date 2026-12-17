@@ -22,14 +22,21 @@
       <h1>Good things from the oven.</h1>
       <p>Our menu follows the seasons and the pace of the dough. A few favorites return every day; the rest are best discovered at the counter.</p>
     </header>
+    <aside class="favorites-panel" aria-labelledby="favorites-title">
+      <h2 id="favorites-title">Your saved bakes</h2>
+      <p id="favorites-count" role="status" aria-live="polite">0 favorites saved.</p>
+      <p id="favorites-empty">Choose a bake below to save it here.</p>
+      <ul id="favorites-list" class="favorite-list"></ul>
+      <p id="favorites-feedback" class="favorites-feedback" aria-live="polite"></p>
+    </aside>
     <section class="menu-section" aria-labelledby="bread-title">
       <p class="eyebrow">Flour, water, patience</p>
       <h2 id="bread-title">Breads</h2>
       <p>Long-fermented doughs with a hearty crust and plenty of character.</p>
       <div class="product-list">
-        <article class="product"><div><h3>Signature Loaf</h3><p>Country sourdough, naturally leavened</p></div><span class="price">Daily</span></article>
-        <article class="product"><div><h3>Seeded Hearth</h3><p>Toasted seeds folded through whole wheat</p></div><span class="price">Most mornings</span></article>
-        <article class="product"><div><h3>Olive &amp; Herb</h3><p>Briny olives with garden herbs</p></div><span class="price">Some days</span></article>
+        <article class="product" data-product-id="signature-loaf"><div><h3>Signature Loaf</h3><p>Country sourdough, naturally leavened</p></div><span class="price">Daily</span></article>
+        <article class="product" data-product-id="seeded-hearth"><div><h3>Seeded Hearth</h3><p>Toasted seeds folded through whole wheat</p></div><span class="price">Most mornings</span></article>
+        <article class="product" data-product-id="olive-herb"><div><h3>Olive &amp; Herb</h3><p>Briny olives with garden herbs</p></div><span class="price">Some days</span></article>
       </div>
       <figure class="signature-figure">
         <img src="images/signature-loaf.svg" alt="A round sourdough loaf, scored by hand and baked to a deep golden brown">
@@ -41,9 +48,9 @@
       <h2 id="pastry-title">Pastries</h2>
       <p>Rolled, folded, and baked until their edges turn beautifully golden.</p>
       <div class="product-list">
-        <article class="product"><div><h3>Butter Croissant</h3><p>Flaky layers, made with cultured butter</p></div><span class="price">Every day</span></article>
-        <article class="product"><div><h3>Seasonal Morning Bun</h3><p>Soft spiral with a rotating fruit or spice</p></div><span class="price">Small batch</span></article>
-        <article class="product"><div><h3>Jammy Hand Pie</h3><p>Short, tender pastry with house fruit jam</p></div><span class="price">When the fruit is good</span></article>
+        <article class="product" data-product-id="butter-croissant"><div><h3>Butter Croissant</h3><p>Flaky layers, made with cultured butter</p></div><span class="price">Every day</span></article>
+        <article class="product" data-product-id="seasonal-morning-bun"><div><h3>Seasonal Morning Bun</h3><p>Soft spiral with a rotating fruit or spice</p></div><span class="price">Small batch</span></article>
+        <article class="product" data-product-id="jammy-hand-pie"><div><h3>Jammy Hand Pie</h3><p>Short, tender pastry with house fruit jam</p></div><span class="price">When the fruit is good</span></article>
       </div>
     </section>
     <section class="menu-section" aria-labelledby="cakes-title">
@@ -51,8 +58,8 @@
       <h2 id="cakes-title">Cakes</h2>
       <p>Simple celebration cakes made to share. Please ask ahead about availability and seasonal flavors.</p>
       <div class="product-list">
-        <article class="product"><div><h3>Olive Oil Citrus Cake</h3><p>Soft crumb with bright seasonal citrus</p></div><span class="price">By request</span></article>
-        <article class="product"><div><h3>Chocolate Buttermilk Cake</h3><p>Deep cocoa, satin frosting, no fuss</p></div><span class="price">By request</span></article>
+        <article class="product" data-product-id="olive-oil-citrus-cake"><div><h3>Olive Oil Citrus Cake</h3><p>Soft crumb with bright seasonal citrus</p></div><span class="price">By request</span></article>
+        <article class="product" data-product-id="chocolate-buttermilk-cake"><div><h3>Chocolate Buttermilk Cake</h3><p>Deep cocoa, satin frosting, no fuss</p></div><span class="price">By request</span></article>
       </div>
       <p><a class="button-link" href="contact.html">Ask about a cake</a></p>
     </section>
@@ -61,5 +68,6 @@
     <p>North Star Bakery · Small batches, shared gladly.</p>
     <nav class="footer-nav" aria-label="Footer navigation"><a href="index.html">Home</a><a href="about.html">Story &amp; hours</a><a href="contact.html">Contact</a></nav>
   </footer>
+  <script type="module" src="index.js"></script>
 </body>
 </html>
